@@ -90,7 +90,7 @@ Also the issue tracker is for actual problems/features or other things that main
 may need to work on. It is not a tool to get generic end user support, you can use GitHub Discussions for that.
 
 Please don't include any private/sensitive information in your issue!
-Security issues should NOT be reported via GitHub and should instead be reported via the process described [here](SECURITY.md).
+Security issues should NOT be reported via the GitHub issue tracker and should instead be reported via the process described [here](SECURITY.md).
 
 ### Working On Issues
 
